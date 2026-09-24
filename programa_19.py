@@ -11,5 +11,7 @@ for n in range(10):
 for _ in range(4):
     print("mexico")
 
-for y in range(0, -9, -1):
+for y in range(0, -10, -1):
     print(y)
+
+# range(inicia en, termina hasta, incremento/decremento)

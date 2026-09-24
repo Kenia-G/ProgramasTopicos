@@ -13,3 +13,11 @@ for y in a:
 
 for z in c:
     print(z)
+# se itera 6 veces
+
+for m in [4, 3]:
+    print(m)
+
+d = range(-1, -2)
+for x in d:
+    print(x)

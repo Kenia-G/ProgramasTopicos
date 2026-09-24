@@ -6,4 +6,5 @@ altura = int(input())
 for _ in range(altura-1):
     print("*")
 
-print("*****")
+print("* * * *")
+

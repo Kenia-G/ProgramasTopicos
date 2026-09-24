@@ -5,3 +5,4 @@ cadena = input()
 
 for c in cadena:
     print(c)
+

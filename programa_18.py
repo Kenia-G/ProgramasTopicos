@@ -16,8 +16,10 @@ for _ in a:
 # el print intera cada elemento de esa secuencia hasta que ya
 # no exista
 # el for necesita un objeto interador
+
 # un objeto interador es un objeto que tiene una secuencia de 
 # elementos, del tipo que sea
+
 # for _, "_" es un OBJETO ANONIMO
 
 # cuando ocupar un objeto anonimo? cuando quiero que un ciclo 
@@ -39,5 +41,6 @@ for pares in range(0, 31, 2):
 for numero in range(10, -5, -1):
     print(numero)
 
-for numeroos in range(-10, 5, +1):
+for numeroos in range(-10, 6, +1):
     print(numeroos)
+

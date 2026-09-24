@@ -7,3 +7,5 @@ while c <= 10:
 
 for x in range(1, 11):
     print(f"{x} x 2 = {x*2}")
+
+    
